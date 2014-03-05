@@ -62,7 +62,7 @@ Working [example](./docs/configuration-example/option1).
  </dependencies>
  </plugin>
 ```
- * Create _dbpatch.properties_ file. Described [below](#wiki-properties-file).
+ * Create _dbpatch.properties_ file. Described [below](#wiki-properties-file).  
 Working [example](./docs/configuration-example/option2).
 
 ## Properties file
