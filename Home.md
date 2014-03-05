@@ -1,5 +1,5 @@
 # Maven dbpatch plugin
-**This plugin allows you to version database changes (sql patches) with maven. It can automaticly apply patches as well as execute roll-backs scripts.**
+This plugin allows you to version database changes (sql patches) with maven. It can automaticly apply patches as well as execute roll-backs scripts.
 
 ## Key features
 * Manage SQL patches
