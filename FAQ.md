@@ -42,6 +42,10 @@ Rollback goal requires additional property **-Dmaven.dbpatch.stop=patchName** or
 If **maven.dbpatch.stop** is used all patches up to patchName (inclusive) is reverted. If **maven.dbpatch.single** is used only patchName is reverted.
 ****
 
+### can I use it without maven?
+Yes. You can use it as simple application with a GUI.  
+See [command line mode](Command-line).
+****
 ### Not working with Oracle
 Oracle users must add to [configuration](Configuration#wiki-dialect) a `dialect` property `db.dialect=oracle`. Where `db` is a profile id.
 
