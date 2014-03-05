@@ -69,10 +69,10 @@ Each line contains `profileID`, `propertyName` and `propertyValue`
 Lines starting with `#` are comments.
 
 ### Example
-```
+```bash
 # configuration for first profile (mydb)
 mydb.driverClass=org.postgresql.Driver
-mydb.jdbcUri=jdbc:postgresql://localhost/my_db
+mydb.jdbcUri=jdbc:postgresql://localhost/my_db1
 mydb.username=db_username
 mydb.password=db_secretpass
 # directories to scan for database patches (coma separated)
@@ -82,7 +82,7 @@ mydb.rollbackDirs=rollbacks
 
 # configuration for next profile (db2)
 db2.driverClass=org.postgresql.Driver
-db2.jdbcUri=jdbc:postgresql://localhost/my_db
+db2.jdbcUri=jdbc:postgresql://localhost/my_db2
 db2.username=db_username
 db2.password=db_secretpass
 db2.patchDirs=dbpatches – coma separated directories with patches
