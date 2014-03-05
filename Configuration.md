@@ -41,7 +41,7 @@ Put all necessary configuration into your _pom.xml_ file.
 ```
 
 ## Option 2: With a properties file
-1. Put basic configuration template into your _pom.xml_ file.
+ * Put basic configuration template into your _pom.xml_ file.
 ```xml
 <plugin>
      <groupId>org.jsoftware</groupId>
@@ -60,7 +60,7 @@ Put all necessary configuration into your _pom.xml_ file.
  </dependencies>
  </plugin>
 ```
-2. Create _dbpatch.properties_ file. 
+ * Create _dbpatch.properties_ file. 
 
 ## Properties file
 ### Syntax
