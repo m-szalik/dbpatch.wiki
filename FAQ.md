@@ -29,7 +29,7 @@ State of each patch is stored in your database in table **db_patches**. The tabl
 ****
 
 ### How to deactivate dbpatcher?
-You can set system property **maven.dbpatch.skip** to deactivate patcher.
+You can set system property **maven.dbpatch.skip** to deactivate dbPatch.  
 ```mvn -Dmaven.dbpatch.skip=true <your maven goal>```
 ****
 
