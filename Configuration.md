@@ -72,7 +72,7 @@ Lines starting with `#` are comments.
 
 ### Configuration example
 ```bash
-# configuration for first profile (mydb)
+# configuration for first profile (mydb) postgreSQL
 mydb.driverClass=org.postgresql.Driver
 mydb.jdbcUri=jdbc:postgresql://localhost/my_db1
 mydb.username=db_username
@@ -82,9 +82,9 @@ mydb.patchDirs=dbpatches/main,dbpatches/testing
 # directories to scan for rollback patches (coma separated)
 mydb.rollbackDirs=rollbacks
 
-# configuration for next profile (db2)
-db2.driverClass=oracle.jdbc.OracleDriver
-db2.jdbcUri=jdbc:oracle:thin:@//localhost:1521/testdb
+# configuration for next profile (db2) Oracle
+db2.driverClass=oracle.jdbc.driver.OracleDriver
+db2.jdbcUri=jdbc:oracle:thin:@localhost:1521:testdb
 db2.username=db_username
 # Get password from system property or environment variable named "db_secretpass"
 db2.password=${db_secretpass}
