@@ -1,5 +1,5 @@
 ### My patches are applied with wrong order
-See [important convention](Configuration#wiki-important-convention)
+See [important convention](Configuration#wiki-important-convention).
 ****
 
 ### My patch (that contains stored procedures or functions) is miss interpreted.
@@ -40,4 +40,12 @@ A patchDirs property  coma separated list of directories or file paths. Patch ca
 ### How to rollback changes?
 Rollback goal requires additional property **-Dmaven.dbpatch.stop=patchName** or **-Dmaven.dbpatch.single=patchName.**  
 If **maven.dbpatch.stop** is used all patches up to patchName (inclusive) is reverted. If **maven.dbpatch.single** is used only patchName is reverted.
+****
+
+### Not working with Oracle
+Oracle users must add to [configuration](Configuration#wiki-properties-file-syntax) a `dialect` property `db.dialect=oracle`. Where `db` is a profile id.
+
+### Not working with Sybase
+Oracle users must add to [configuration](Configuration#wiki-properties-file-syntax) a `dialect` property `db.dialect=sybase`. Where `db` is a profile id.
+
 ****
