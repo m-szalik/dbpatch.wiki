@@ -29,6 +29,11 @@ You can set system property **maven.dbpatch.skip** to deactivate patcher.
 ```mvn -Dmaven.dbpatch.skip=true <your maven goal>```
 ****
 
-### How to define patch directories (configuration property patchDirs) ?
+### How to define patch directories (configuration property patchDirs)?
 A patchDirs property  coma separated list of directories or file paths. Patch can also contain wild card characters to define file selection mask (example: /sqls/good-*.sql or /sqls/nov???.sql). If mask is not defined the default mask is used - *.sql . So if your patchDirs property contains element like /sqls/ only patches matched to /sqls/*.sql will be executed.
+****
+
+### How to rollback changes?
+Rollback goal requires additional property **-Dmaven.dbpatch.stop=patchName** or **-Dmaven.dbpatch.single=patchName.**  
+If **maven.dbpatch.stop** is used all patches up to patchName (inclusive) is reverted. If **maven.dbpatch.single** is used only patchName is reverted.
 ****
