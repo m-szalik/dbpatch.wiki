@@ -43,9 +43,9 @@ If **maven.dbpatch.stop** is used all patches up to patchName (inclusive) is rev
 ****
 
 ### Not working with Oracle
-Oracle users must add to [configuration](Configuration#wiki-properties-file-syntax) a `dialect` property `db.dialect=oracle`. Where `db` is a profile id.
+Oracle users must add to [configuration](Configuration#wiki-dialect) a `dialect` property `db.dialect=oracle`. Where `db` is a profile id.
 
 ### Not working with Sybase
-Oracle users must add to [configuration](Configuration#wiki-properties-file-syntax) a `dialect` property `db.dialect=sybase`. Where `db` is a profile id.
+Oracle users must add to [configuration](Configuration#wiki-dialect) a `dialect` property `db.dialect=sybase`. Where `db` is a profile id.
 
 ****
