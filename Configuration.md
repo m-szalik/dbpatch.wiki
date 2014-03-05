@@ -81,10 +81,15 @@ mydb.patchDirs=dbpatches/main,dbpatches/testing
 mydb.rollbackDirs=rollbacks
 
 # configuration for next profile (db2)
-db2.driverClass=org.postgresql.Driver
-db2.jdbcUri=jdbc:postgresql://localhost/my_db2
+db2.driverClass=oracle.jdbc.OracleDriver
+db2.jdbcUri=jdbc:oracle:thin:@//localhost:1521/testdb
 db2.username=db_username
 db2.password=db_secretpass
 db2.patchDirs=dbpatches – coma separated directories with patches
+db2.dialect=oracle
+```
 
+### Dialect 
+There are some major differences between databases, some databases required different SQL syntax.
+`Sybase` and `Oracle` users have to add property `dialect` and specify database dialect `sybase` or `oracle`.
 
