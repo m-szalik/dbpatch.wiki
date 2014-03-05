@@ -13,4 +13,4 @@ This plugin allows you to version database changes (sql patches) with maven. It 
  * dbpatch:patch – patch database
  * dbpatch:rollback-list – check if there is a rollback file for each patch
  * dbpatch:rollback – rollback patch or multiple patches
- * dbpatch:interactive – interactive mode [GUI](https://raw.github.com/m-szalik/dbpatch-maven-plugin/master/docs/dbpatch-interactive-screen.png)
+ * dbpatch:interactive – interactive mode ([GUI](https://raw.github.com/m-szalik/dbpatch-maven-plugin/master/docs/dbpatch-interactive-screen.png))
