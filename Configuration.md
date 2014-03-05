@@ -60,9 +60,31 @@ Put all necessary configuration into your _pom.xml_ file.
  </dependencies>
  </plugin>
 ```
- 1. Create _dbpatch.properties_ file. 
+ 2. Create _dbpatch.properties_ file. 
 
-## Properties file syntax
+## Properties file
+### Syntax
+Each line contains `profileID`, `propertyName` and `propertyValue`
+```profileID.propertyName = propertyValue```  
+Lines starting with `#` are comments.
 
+### Example
+```
+# configuration for first profile (mydb)
+mydb.driverClass=org.postgresql.Driver
+mydb.jdbcUri=jdbc:postgresql://localhost/my_db
+mydb.username=db_username
+mydb.password=db_secretpass
+# directories to scan for database patches (coma separated)
+mydb.patchDirs=dbpatches/main,dbpatches/testing
+# directories to scan for rollback patches (coma separated)
+mydb.rollbackDirs=rollbacks
+
+# configuration for next profile (db2)
+db2.driverClass=org.postgresql.Driver
+db2.jdbcUri=jdbc:postgresql://localhost/my_db
+db2.username=db_username
+db2.password=db_secretpass
+db2.patchDirs=dbpatches – coma separated directories with patches
 
 
