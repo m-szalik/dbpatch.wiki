@@ -68,17 +68,7 @@ Each line contains `profileID`, `propertyName` and `propertyValue`
 ```profileID.propertyName = propertyValue```  
 Lines starting with `#` are comments.
 
-If property **rollbackDirs** is omitted the value of **patchDirs** is used with file mask *.rollback. You can change mask for rollback files using configuration property **rollbackSuffix**.  
-Example: `mydb.rollbackSuffix=*.undo`
-
-You can use system properties `-DpropertyName=properyValue` and environment variables in configuration file by using `${key}`. Where `${key}` is replaced proper value. Example below:
-```bash
-db2.myProp=myValue${systemProp}
-db2.key=ABC${myProp}
-``
-If `systemProp` is set by `-DsystemProp=SP` the results would be resolved as follows: `db2.key=ABCmyValueSP`
-
-### Example
+### Configuration example
 ```bash
 # configuration for first profile (mydb)
 mydb.driverClass=org.postgresql.Driver
@@ -94,7 +84,8 @@ mydb.rollbackDirs=rollbacks
 db2.driverClass=oracle.jdbc.OracleDriver
 db2.jdbcUri=jdbc:oracle:thin:@//localhost:1521/testdb
 db2.username=db_username
-db2.password=db_secretpass
+# Get password from system property or environment variable named "db_secretpass"
+db2.password=${db_secretpass}
 db2.patchDirs=dbpatches – coma separated directories with patches
 db2.dialect=oracle
 ```
@@ -103,3 +94,14 @@ db2.dialect=oracle
 There are some major differences between databases, some databases required different SQL syntax.
 `Sybase` and `Oracle` users have to add property `dialect` and specify database dialect `sybase` or `oracle`.
 
+### Roll back patches
+If property **rollbackDirs** is omitted the value of **patchDirs** is used with file mask *.rollback. You can change mask for rollback files using configuration property **rollbackSuffix**.  
+Example: `mydb.rollbackSuffix=*.undo`
+
+### System properties and environment variables
+You can use system properties `-DpropertyName=properyValue` and environment variables in configuration file by using `${key}`. Where `${key}` is replaced proper value. Example below:
+```bash
+db2.myProp=myValue${systemProp}
+db2.key=ABC${myProp}
+```
+If `systemProp` is set by `-DsystemProp=SP` the results would be resolved as follows: `db2.key=ABCmyValueSP`
