@@ -10,7 +10,7 @@ There are two different methods how you can configure dbpatch plugin.
 * [Option 1](#wiki-option-1-with-pomxml-only) - with pom.xml only
 * [Option 2](#wiki-option-2-with-a-properties-file) with a properties file
 
-If you are going to use this software without maven choose the 2nd option.
+If you are going to use this software without maven choose the 2nd option.  
 Example [how to use it](./docs/configuration-example/option1) without maven.
 
 ## Option 1: With pom.xml only
