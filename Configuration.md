@@ -39,6 +39,7 @@ If you are going to use this software without maven choose the 2nd option.
  </dependencies>
  </plugin>
 ```
+Working [example](./docs/configuration-example/option1).
 
 ## Option 2: With a properties file
  * Put basic configuration template into your _pom.xml_ file.
@@ -61,6 +62,7 @@ If you are going to use this software without maven choose the 2nd option.
  </plugin>
 ```
  * Create _dbpatch.properties_ file. Described [below](#wiki-properties-file).
+Working [example](./docs/configuration-example/option2).
 
 ## Properties file
 ### Syntax
