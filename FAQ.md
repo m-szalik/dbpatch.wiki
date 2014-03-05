@@ -14,9 +14,10 @@ You can see how your patch is interpreted using **mvn dbpatch:help-parse -Ddbpat
 
 ### What does the symbol next to patch name mean?
 When you run goal dbpatch:list you can see all patches that are available for configuration you selected in pom file. Before file name you can see symbol that indicate database patch state. Those symbols are:  
-* __* (star)__ for patches that was applied to your database  
-* __+ (plus)__ for patches that should be applied to your database  
-* __P__ for patches that are in progress or an error occurred during applying  
+* __* (star)__ for patches that was applied to your database
+* __+ (plus)__ for patches that should be applied to your database
+* __P__ for patches that are in progress or an error occurred during applying
+
 ****
 
 ### Where patch states are stored?
