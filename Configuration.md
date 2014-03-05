@@ -7,8 +7,8 @@ Where `XXXX` part is four digit number and `NAME` is a patch title.
 
 ## Two methods of configuration
 There are two different methods how you can configure dbpatch plugin.
-* With pom.xml only
-* With a properties file
+* [Option 1](#wiki-option-1-with-pomxml-only) - with pom.xml only
+* [Option 2](#wiki-option-2-with-a-properties-file) with a properties file
 
 If you are going to use this software without maven choose the 2nd option.
 
