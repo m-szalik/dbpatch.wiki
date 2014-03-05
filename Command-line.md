@@ -6,6 +6,9 @@ By default it runs in interactive graphic mode, by adding goal command line argu
 ```bash
 java -jar dbpatch.jar interactive ./dbpatch.properties 
 ```
-
+or 
+```bash
+java -cp "~/.m2/repository/mysql/mysql-connector-java/5.1.19/mysql-connector-java-5.1.19.jar:dbpatch.jar" org.jsoftware.DbPatch interactive ./dbpatch.properties
+```
 
 **Do not forget to add database driver to classpath.**
