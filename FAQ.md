@@ -42,7 +42,7 @@ Rollback goal requires additional property **-Dmaven.dbpatch.stop=patchName** or
 If **maven.dbpatch.stop** is used all patches up to patchName (inclusive) is reverted. If **maven.dbpatch.single** is used only patchName is reverted.
 ****
 
-### can I use it without maven?
+### Can I use it without maven?
 Yes. You can use it as simple application with a GUI.  
 See [command line mode](Command-line).
 ****
