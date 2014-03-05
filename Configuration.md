@@ -13,7 +13,7 @@ There are two different methods how you can configure dbpatch plugin.
 If you are going to use this software without maven choose the 2nd option.
 
 ## Option 1: With pom.xml only
-Put all necessary configuration into your _pom.xml_ file.
+ * Put all necessary configuration into your _pom.xml_ file.
 ```xml
 <plugin>
      <groupId>org.jsoftware</groupId>
@@ -60,7 +60,7 @@ Put all necessary configuration into your _pom.xml_ file.
  </dependencies>
  </plugin>
 ```
- * Create _dbpatch.properties_ file. 
+ * Create _dbpatch.properties_ file. Described [below](#wiki-properties-file).
 
 ## Properties file
 ### Syntax
