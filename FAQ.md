@@ -38,8 +38,10 @@ A patchDirs property  coma separated list of directories or file paths. Patch ca
 ****
 
 ### How to rollback changes?
-Rollback goal requires additional property **-Dmaven.dbpatch.stop=patchName** or **-Dmaven.dbpatch.single=patchName.**  
-If **maven.dbpatch.stop** is used all patches up to patchName (inclusive) is reverted. If **maven.dbpatch.single** is used only patchName is reverted.
+Rollback goal requires additional property. It ban be one of:
+* use `-Dmaven.dbpatch.stop=patchName` to roll back all patches up to patchName (inclusive)
+* use `-Dmaven.dbpatch.single=patchName` to roll back _patchName_ only
+
 ****
 
 ### Can I use it without maven?
