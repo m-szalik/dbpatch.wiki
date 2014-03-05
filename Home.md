@@ -1,0 +1,1 @@
+Welcome to the dbpatch-maven-plugin wiki!
