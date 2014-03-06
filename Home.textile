@@ -16,4 +16,4 @@ This plugin allows you to version database changes (sql patches) with maven. It 
  * dbpatch:interactive – [interactive mode](Command-line) ([GUI](https://raw.github.com/m-szalik/dbpatch-maven-plugin/master/docs/dbpatch-interactive-screen.png))
 
 ## Questions and problems
-In case of problems or questions contact me by [creating an issue](https://github.com/m-szalik/dbpatch-maven-plugin/issues) on GitHub.
+In case of problems or questions contact me by [creating an issue](https://github.com/m-szalik/dbpatch-maven-plugin/issues/new) on GitHub.
