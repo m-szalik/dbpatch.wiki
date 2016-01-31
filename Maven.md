@@ -96,7 +96,7 @@ There are some major differences between databases, some databases required diff
 If property **rollbackDirs** is omitted the value of **patchDirs** is used with file mask *.rollback. You can change mask for rollback files using configuration property **rollbackSuffix**.  
 Example: `mydb.rollbackSuffix=*.undo`
 
-See also 
+See also [Naming convention for SQL scripts](/m-szalik/dbpatch/wiki/SQL-scripts)
 
 ### System properties and environment variables
 You can use system properties `-DpropertyName=properyValue` and environment variables in configuration file by using `${key}`. Where `${key}` is replaced proper value. Example below:
