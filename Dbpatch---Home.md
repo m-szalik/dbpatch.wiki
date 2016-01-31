@@ -8,8 +8,8 @@ Allows you to version database changes (sql patches) with maven/gradle or standa
 * Roll back selected patches
 
 ## Configure with Gradle or Maven
- * [gradle](Gradle)
- * [maven](Maven)
+ * [Gradle plugin](gradle)
+ * [Maven plugin](maven)
 
 ## Questions and problems
 In case of problems or questions contact me by [creating an issue](https://github.com/m-szalik/dbpatch-maven-plugin/issues/new) on GitHub.
