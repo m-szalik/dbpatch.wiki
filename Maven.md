@@ -12,9 +12,9 @@ Example [how to use it](./docs/configuration-example/option1) without maven.
  * Put all necessary configuration into your _pom.xml_ file.
 ```xml
 <plugin>
-     <groupId>org.jsoftware</groupId>
-     <artifactId>dbpatch</artifactId>
-     <version>3.3</version>
+     <groupId>org.jsoftware.dbpatch</groupId>
+     <artifactId>dbpatch-maven-plugin</artifactId>
+     <version>4.0</version>
  <configuration>
      <conf>
           <!-- put all configuration properties from properties file here -->
@@ -42,7 +42,7 @@ Working [example](./docs/configuration-example/option1).
 ```xml
 <plugin>
      <groupId>org.jsoftware.dbpatch</groupId>
-     <artifactId>maven-dbpatch=plugin</artifactId>
+     <artifactId>maven-dbpatch-plugin</artifactId>
      <version>4.0</version>
  <configuration>
      <configFile>dbpatch.properties</configFile> <!-- path to configuration file by default classpath:dbpatch.properties -->
@@ -95,6 +95,8 @@ There are some major differences between databases, some databases required diff
 ### Roll back patches
 If property **rollbackDirs** is omitted the value of **patchDirs** is used with file mask *.rollback. You can change mask for rollback files using configuration property **rollbackSuffix**.  
 Example: `mydb.rollbackSuffix=*.undo`
+
+See also 
 
 ### System properties and environment variables
 You can use system properties `-DpropertyName=properyValue` and environment variables in configuration file by using `${key}`. Where `${key}` is replaced proper value. Example below:
