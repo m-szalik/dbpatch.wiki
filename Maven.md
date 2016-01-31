@@ -1,0 +1,1 @@
+# Maven plugin (maven-dbpatch-plugin)
